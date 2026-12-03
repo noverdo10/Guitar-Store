@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Senar &amp; Kayu — Toko Gitar, Amplifier &amp; Aksesoris Musik</title>
+  <meta name="description" content="Toko gitar akustik, gitar elektrik, bass, amplifier, efek pedal, senar, dan aksesoris musik original dengan gratis setup luthier dan garansi resmi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="promo-bar">
+    <div class="container promo-bar-inner">
+      <span>Gratis Setup Luthier &amp; Cek Intonasi Setiap Pembelian Gitar</span>
+      <span class="promo-sep" aria-hidden="true">•</span>
+      <span>Gunakan kode <strong>SENAR10</strong> untuk diskon 10% aksesoris &amp; gitar pilihan</span>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Senar &amp; Kayu Beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 3l8 8-3 3-8-8 3-3z"/>
+            <path d="M19 8L9 18a6 6 0 1 0 5 5l10-10"/>
+            <circle cx="11" cy="21" r="1.5" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>3point &amp; RIzki</strong>
+          <small>Guitar &amp; Gear Atelier</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigasi Utama">
+        <a href="#katalog">Katalog</a>
+        <a href="#paket">Paket Pemula</a>
+        <a href="#luthier">Garansi &amp; Setup</a>
+        <a href="#ulasan">Ulasan</a>
+      </nav>
+
+      <div class="header-search">
+        <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+        </svg>
+        <input type="search" id="searchInput" placeholder="Cari Stratocaster, senar, capo, ampli..." aria-label="Cari produk">
+        <button type="button" id="clearSearchBtn" class="clear-search" hidden aria-label="Hapus pencarian">&times;</button>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggle" title="Ganti tema terang/gelap" aria-label="Ganti tema">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="ordersHistoryBtn" title="Riwayat Pesanan" aria-label="Riwayat Pesanan">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/>
+          </svg>
+          <span class="badge-dot" id="ordersBadge" hidden>0</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="wishlistToggleBtn" title="Favorit Saya" aria-label="Favorit Saya">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+          <span class="badge-count" id="wishlistBadge" hidden>0</span>
+        </button>
+
+        <button type="button" class="cart-btn" id="openCartBtn" aria-label="Buka Keranjang Belanja">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-btn-label">Keranjang</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Showcase -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Showroom Resmi &amp; Bengkel Gitar</div>
+          <h1>Buatan Tangan Asli Sang Maestro &amp; Aksesoris gitar</h1>
+          <p class="hero-lead">
+            Temukan gitar akustik Berkualitas tinggi, elektrik klasik, hingga senar dan efek pedal original. Setiap instrumen melewati inspeksi fret dan setup action gratis sebelum dikirim.
+          </p>
+          <div class="hero-cta">
+            <a href="#katalog" class="btn btn-primary">Jelajahi Katalog</a>
+            <a href="#paket" class="btn btn-outline">Lihat Paket Pemula</a>
+          </div>
+          <dl class="hero-stats">
+            <div>
+              <dt>100% Original</dt>
+              <dd>Garansi Resmi Distributor</dd>
+            </div>
+            <div>
+              <dt>Gratis Setup</dt>
+              <dd>Cek Neck, Fret &amp; Action</dd>
+            </div>
+            <div>
+              <dt>Packing Kayu</dt>
+              <dd>Aman Kirim Seluruh RI</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="assets/hero-guitar.jpg" alt="Koleksi gitar elektrik sunburst dan gitar akustik spruce di showroom Senar &amp; Kayu" loading="eager">
+            <div class="hero-floating-card">
+              <span class="floating-tag">Pilihan Luthier</span>
+              <strong>Setup Playability Standar Studio</strong>
+              <p>Senar nyaman ditekan sejak hari pertama sampai di rumah Anda.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Shortcuts -->
+    <section class="category-strip">
+      <div class="container">
+        <div class="category-cards" id="categoryShortcuts">
+          <button type="button" class="cat-card is-active" data-category="semua">
+            <span class="cat-title">Semua Koleksi</span>
+            <span class="cat-sub">12+ Produk Pilihan</span>
+          </button>
+          <button type="button" class="cat-card" data-category="elektrik">
+            <span class="cat-title">Gitar Elektrik</span>
+            <span class="cat-sub">Strat, Tele &amp; Singlecut</span>
+          </button>
+          <button type="button" class="cat-card" data-category="akustik">
+            <span class="cat-title">Gitar Akustik</span>
+            <span class="cat-sub">Dreadnought &amp; Akustik-Elektrik</span>
+          </button>
+          <button type="button" class="cat-card" data-category="bass-klasik">
+            <span class="cat-title">Bass &amp; Klasik</span>
+            <span class="cat-sub">Nylon &amp; Jazz Bass</span>
+          </button>
+          <button type="button" class="cat-card" data-category="ampli-efek">
+            <span class="cat-title">Ampli &amp; Efek</span>
+            <span class="cat-sub">Tweed Amp &amp; Overdrive</span>
+          </button>
+          <button type="button" class="cat-card" data-category="aksesoris">
+            <span class="cat-title">Senar &amp; Aksesoris</span>
+            <span class="cat-sub">Senar, Capo, Strap, Kabel</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Product Catalog -->
+    <section class="catalog-section" id="katalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Katalog Produk</span>
+            <h2>Instrumen &amp; Aksesoris Siap Kirim</h2>
+          </div>
+          <p class="result-meta" id="resultMeta">Menampilkan 12 produk</p>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="filter-group">
+            <label for="categorySelect">Kategori</label>
+            <select id="categorySelect">
+              <option value="semua">Semua Kategori</option>
+              <option value="elektrik">Gitar Elektrik</option>
+              <option value="akustik">Gitar Akustik</option>
+              <option value="bass-klasik">Bass &amp; Klasik</option>
+              <option value="ampli-efek">Amplifier &amp; Efek</option>
+              <option value="aksesoris">Senar &amp; Aksesoris</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="priceSelect">Rentang Harga</label>
+            <select id="priceSelect">
+              <option value="semua">Semua Harga</option>
+              <option value="under-500">Di bawah Rp500 rb</option>
+              <option value="500-3000">Rp500 rb – Rp3 jt</option>
+              <option value="3000-7000">Rp3 jt – Rp7 jt</option>
+              <option value="over-7000">Di atas Rp7 jt</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="sortSelect">Urutkan</label>
+            <select id="sortSelect">
+              <option value="featured">Paling Direkomendasikan</option>
+              <option value="price-asc">Harga: Terendah ke Tertinggi</option>
+              <option value="price-desc">Harga: Tertinggi ke Terendah</option>
+              <option value="rating-desc">Rating Tertinggi</option>
+            </select>
+          </div>
+
+          <label class="toggle-chip">
+            <input type="checkbox" id="inStockOnly">
+            <span>Ready Stock saja</span>
+          </label>
+
+          <label class="toggle-chip">
+            <input type="checkbox" id="wishlistOnly">
+            <span>Favorit saja</span>
+          </label>
+
+          <button type="button" class="btn-link" id="resetFilterBtn" hidden>Reset Filter</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <h3>Produk tidak ditemukan</h3>
+          <p>Coba ubah kata kunci pencarian atau reset filter kategori dan harga.</p>
+          <button type="button" class="btn btn-primary" id="emptyResetBtn">Tampilkan Semua Produk</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Bundles -->
+    <section class="bundles-section" id="paket">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Paket Hemat Kurasi</span>
+            <h2>Paket Siap Main Lebih Hemat</h2>
+          </div>
+          <p class="section-subtext">Cocok untuk pemula maupun upgrade setup kamar &amp; panggung.</p>
+        </div>
+        <div class="bundles-grid" id="bundlesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Luthier Quality & Workshop -->
+    <section class="luthier-section" id="luthier">
+      <div class="container luthier-grid">
+        <div class="luthier-intro">
+          <span class="section-kicker">Standar Senar &amp; Kayu</span>
+          <h2>Kenapa Beli Gitar di Sini Berbeda?</h2>
+          <p>
+            Banyak gitar baru datang dari pabrik dengan action terlalu tinggi atau fret tajam. Teknisi luthier kami memeriksa setiap unit sebelum masuk kotak kayu pengiriman.
+          </p>
+          <div class="promo-callout">
+            <div>
+              <span class="promo-badge">Kode Promo</span>
+              <strong>SENAR10</strong>
+              <small>Potongan 10% maksimal Rp500.000 di keranjang</small>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="copyPromoBtn">Salin Kode</button>
+          </div>
+        </div>
+        <div class="luthier-steps">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>Inspeksi Kayu &amp; Truss Rod</h3>
+            <p>Pemeriksaan kelurusan neck, kekeringan fingerboard, serta kestabilan bridge dan tuning machine.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>Setting Action &amp; Intonasi</h3>
+            <p>Penyetelan ketinggian senar (bisa request ceper/fingerstyle) dan poles fret agar nyaman dimainkan.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>Garansi &amp; Packing Kayu</h3>
+            <p>Dikirim dengan bubble wrap ganda, silica gel, dan rangka kayu pelindung plus asuransi pengiriman.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="reviews-section" id="ulasan">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Testimoni Pelanggan</span>
+            <h2>Dipercaya Gitaris &amp; Studio Musik</h2>
+          </div>
+        </div>
+        <div class="reviews-grid">
+          <blockquote class="review-card">
+            <div class="stars" aria-label="5 dari 5 bintang">★★★★★</div>
+            <p>"Request setting action rendah buat fingerstyle langsung dikerjakan rapi. Akustik spruce-nya sampai Jakarta aman pakai packing kayu."</p>
+            <footer><strong>Dimas Pratama</strong> — Jakarta Selatan</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="stars" aria-label="5 dari 5 bintang">★★★★★</div>
+            <p>"Beli Strat sunburst plus ampli tweed mini. Suara clean-nya renyah, dikasih bonus kabel braided dan cek intonasi gratis."</p>
+            <footer><strong>Raka Mahendra</strong> — Bandung</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="stars" aria-label="5 dari 5 bintang">★★★★★</div>
+            <p>"Stok senar Elixir dan aksesorisnya lengkap dan asli. Proses checkout cepat, nomor resi dan foto gitar sebelum kirim juga dikabari."</p>
+            <footer><strong>Nadia Kusuma</strong> — Surabaya</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Senar &amp; Kayu</div>
+        <p class="footer-desc">
+          Showroom gitar akustik, elektrik, bass, amplifier, dan aksesoris musik original. Jl. Kaliurang KM 6,5, Sleman, Yogyakarta.
+        </p>
+      </div>
+      <div>
+        <h4>Jam Operasional</h4>
+        <ul class="footer-list">
+          <li>Senin – Sabtu: 10.00 – 21.00 WIB</li>
+          <li>Minggu: 12.00 – 19.00 WIB</li>
+          <li>WhatsApp: 0812-3456-7890</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Layanan Toko</h4>
+        <ul class="footer-list">
+          <li>Setup &amp; Ganti Senar Gratis</li>
+          <li>Packing Kayu &amp; Asuransi</li>
+          <li>Garansi Elektronik 1 Tahun</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Senar &amp; Kayu Guitar Store.</span>
+      <span>Simulasi web toko gitar interaktif • Data keranjang &amp; pesanan tersimpan lokal di browser.</span>
+    </div>
+  </footer>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Keranjang Belanja">
+    <div class="drawer-head">
+      <div>
+        <h3>Keranjang Belanja</h3>
+        <span id="drawerItemCount">0 item</span>
+      </div>
+      <button type="button" class="close-btn" id="closeCartBtn" aria-label="Tutup keranjang">&times;</button>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer"></div>
+
+    <div class="drawer-foot" id="cartFooter">
+      <div class="promo-input-row">
+        <input type="text" id="promoCodeInput" placeholder="Kode promo (coba: SENAR10)" aria-label="Kode promo">
+        <button type="button" class="btn btn-outline btn-sm" id="applyPromoBtn">Pakai</button>
+      </div>
+      <p class="promo-feedback" id="promoFeedback" hidden></p>
+
+      <div class="cart-summary-rows">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">Rp0</span>
+        </div>
+        <div class="summary-row discount" id="discountRow" hidden>
+          <span>Diskon (<span id="activePromoLabel"></span>)</span>
+          <span id="cartDiscount">-Rp0</span>
+        </div>
+        <div class="summary-row">
+          <span>Estimasi Ongkir</span>
+          <span id="cartShipping">Rp0</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total Pembayaran</span>
+          <strong id="cartTotal">Rp0</strong>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-block" id="proceedCheckoutBtn">Lanjut ke Pembayaran</button>
+    </div>
+  </aside>
+
+  <!-- Product Detail Modal -->
+  <dialog class="modal" id="productModal" aria-labelledby="modalProductTitle">
+    <div class="modal-card modal-product" id="productModalContent"></div>
+  </dialog>
+
+  <!-- Checkout & Order Receipt Modal -->
+  <dialog class="modal" id="checkoutModal" aria-labelledby="checkoutTitle">
+    <div class="modal-card modal-checkout" id="checkoutModalContent"></div>
+  </dialog>
+
+  <!-- Orders History Modal -->
+  <dialog class="modal" id="ordersModal" aria-labelledby="ordersTitle">
+    <div class="modal-card modal-orders" id="ordersModalContent"></div>
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
